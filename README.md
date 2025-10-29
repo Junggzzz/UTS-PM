@@ -29,8 +29,6 @@ Aplikasi ini dilengkapi dengan fitur keranjang, checkout, favorit, dan riwayat p
 
 ## 📸 Screenshots
 
-> Masukkan screenshot aplikasi di sini (opsional)
-
 <img width="1912" height="972" alt="image" src="https://github.com/user-attachments/assets/c204a668-ccb1-4cf8-920c-7f6205e84353" />
 <img width="1905" height="962" alt="image" src="https://github.com/user-attachments/assets/566fff50-4191-4120-9fe1-2f505046c39a" />
 <img width="1906" height="957" alt="image" src="https://github.com/user-attachments/assets/f05b5817-f9f9-4b2d-bfae-5339ff75838f" />
