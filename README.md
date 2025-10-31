@@ -75,3 +75,6 @@ Struktur Folder
 -Checkout jika sudah siap
 3. Pilih alamat dan metode pembayaran, lalu selesaikan checkout.
 4. Riwayat pesanan bisa dilihat di halaman Orders.
+
+
+link LOOM : https://www.loom.com/share/739edf1b7e7d4867ab079e871018bd26
